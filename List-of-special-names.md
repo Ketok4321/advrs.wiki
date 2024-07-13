@@ -22,3 +22,6 @@ These are implemented by adv libraries, but have special meaning for the interpr
 - `'builtin:pop_char'` - Pops a char from the char stack
 - `'builtin:write'` - Writes the contents of the char stack to stdio, then clears it
 - `'builtin:read'` - Clears the char stack, then reads line from stdio and pushes it
+
+## Main method
+- `main` - The method that's called on the entry point object 
