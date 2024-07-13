@@ -16,7 +16,7 @@ All classes whose name consists of one character wrapped in single quotes will b
 
 # Methods
 ## Built-in methods
-These are implemented by adv libraries, but have special meaning for the interpreter. If their body is empty, they will have special behaviour.
+These are implemented by adv libraries, but have special meaning for the interpreter. If they're called on the entry point object and their body is empty, they will have special behaviour.
 
 - `'builtin:push_char'` - Pushes a char to the char stack
 - `'builtin:pop_char'` - Pops a char from the char stack
