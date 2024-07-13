@@ -9,7 +9,7 @@ These are embedded into the interpreter and are always loaded.
 ## Special classes
 These are implemented by adv libraries, but have special meaning for the interpreter. If any of these is not defined, `Null` will be used instead.
 - `True` - Is returned by `is` and `=` expressions; Triggers `if` and `while` statements
-- False - Is returned by `is` and `=` expressions
+- `False` - Is returned by `is` and `=` expressions
 
 ## Characters
 All classes whose name consists of one character wrapped in single quotes will be treated as chars by built-in methods.
