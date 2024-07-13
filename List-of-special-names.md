@@ -18,7 +18,7 @@ All classes whose name consists of one character wrapped in single quotes will b
 ## Built-in methods
 These are implemented by adv libraries, but have special meaning for the interpreter. If their body is empty, they will have special behaviour.
 
-`'builtin:push_char'` - Pushes a char to the char stack
-`'builtin:pop_char'` - Pops a char from the char stack
-`'builtin:write'` - Writes the contents of the char stack to stdio, then clears it
-`'builtin:read'` - Clears the char stack, then reads line from stdio and pushes it
+- `'builtin:push_char'` - Pushes a char to the char stack
+- `'builtin:pop_char'` - Pops a char from the char stack
+- `'builtin:write'` - Writes the contents of the char stack to stdio, then clears it
+- `'builtin:read'` - Clears the char stack, then reads line from stdio and pushes it
